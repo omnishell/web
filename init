@@ -24,8 +24,8 @@ COMMANDS:
     engines   set <engine> [-u <url>] [-e <env>]
               ls|la [-e <env>]
               rm <engine> [-e <env>]
-    open      <mark> [-b <browser>] [-e <env>]
-    search    <terms> [-s <engine>] [-b <browser>] [-e <env>]
+    open      <mark> [-b <browser>] [-p] [-e <env>]
+    search    <terms> [-s <engine>] [-b <browser>] [-p] [-e <env>]
 
 ALIASES:
     w  <mark>              -> web open <mark>
